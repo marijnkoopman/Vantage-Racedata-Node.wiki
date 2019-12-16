@@ -8,8 +8,8 @@ heat: {round: #,number: #}
 
 Dus onderstaande boomstructuur hanteren en vullen /updaten aan de hand van het van onder naar boven verwerken van de identifiers in het binnengekomen bericht:
 
-`- competitionId
+- competitionId
 - distanceId
 - - round
 - - - heat
-- - - - raceId`
+- - - - raceId
