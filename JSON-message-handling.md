@@ -1,9 +1,13 @@
 Onderste objecten fungeren als selectoren volgens een min of meer vaste structuur:
 
-`typeName: "event naam"`  // bepaalt hoe bericht af te handelen -> via een switch een of meerdere functies aanroepen
+`typeName: "event naam"`  bepaalt hoe bericht af te handelen -> via een switch een of meerdere functies aanroepen
+
 `competitionId: ID`
+
 `distanceId: ID`
+
 `heat: {round: #,number: #}`
+
 `race: ID`
 
 Bovenste object is altijd data, maar soms eerdere ook, met name bij indexberichten. Het lijkt erop dat er een object moet komen dat de actieve heats, indices, startpulsen, etc bijhoudt. Plus een tweede groot object dat meer statische waarden opslaat. Die kan opgebouwd volgens onderstaande structuur. Vullen / updaten aan de hand van het van onder naar boven verwerken van de identifiers in het binnengekomen bericht:
